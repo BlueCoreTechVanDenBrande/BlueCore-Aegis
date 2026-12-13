@@ -1,6 +1,6 @@
 # BlueCore Aegis
 
-**Linux WireGuard VPN Security Center — developed by BlueCore Tech**
+**Linux WireGuard VPN Security Center - developed by BlueCore Tech**
 
 BlueCore Aegis provides a desktop interface for NetworkManager-managed WireGuard VPNs, UFW firewall management, protected profile switching, network diagnostics and real-time traffic monitoring.
 
