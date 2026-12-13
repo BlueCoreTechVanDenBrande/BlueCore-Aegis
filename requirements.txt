@@ -1,0 +1,4 @@
+# Prefer distribution packages (python3-pyqt6, python3-gi, gir1.2-nm-1.0).
+# PyGObject also requires native GI/libnm dependencies; see README.
+PyQt6
+PyGObject
