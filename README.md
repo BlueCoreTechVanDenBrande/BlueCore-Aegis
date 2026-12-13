@@ -4,6 +4,28 @@
 
 BlueCore Aegis provides a desktop interface for NetworkManager-managed WireGuard VPNs, UFW firewall management, protected profile switching, network diagnostics and real-time traffic monitoring.
 
+## Screenshots
+
+### VPN Control
+
+WireGuard connection management, protected server switching,
+network diagnostics and real-time traffic monitoring.
+
+![VPN Control](screenshots/vpn-control.png)
+
+### Security Overview
+
+Firewall management, VPN kill switch and network security diagnostics.
+
+![Security Overview](screenshots/security-overview.png)
+
+### Network Configuration
+
+Automatic network detection, manual configuration and WireGuard
+configuration importing.
+
+![Network Configuration](screenshots/network-configuration.png)
+
 ## Features
 
 - Connect and disconnect existing WireGuard profiles.
